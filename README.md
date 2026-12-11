@@ -2,6 +2,8 @@
 
 **Secure RAG Platform — Production-Oriented Prototype** — Phase 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25102045.svg)](https://doi.org/10.5281/zenodo.25102045)
+
 **Live app: [aegisrag.dev](https://aegisrag.dev/login)**
 
 AegisRAG is a secure, tenant-isolated RAG (Retrieval-Augmented Generation) platform designed for regulated industries. It lets teams upload PDF documents, index them into a vector database, and ask natural-language questions — with answers grounded in the documents, returned with source citations, and secured by role-based access control.
