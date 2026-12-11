@@ -318,3 +318,13 @@ AegisRAG/
     (+ earlier: architecture, security-model, threat-model, rag-pipeline,
       evaluation-framework, frontend-architecture)
 ```
+
+---
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE).
+
+## Citation
+
+If you use AegisRAG in your work, please cite it — see [CITATION.cff](CITATION.cff).

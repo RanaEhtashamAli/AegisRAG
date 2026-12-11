@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "AegisRAG: A Tenant-Isolated Retrieval-Augmented Generation Platform for Regulated Industries"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Ali"
+    given-names: "Rana Ehtasham"
+    email: "ranaehtashamali1@gmail.com"
+repository-code: "https://github.com/RanaEhtashamAli/AegisRAG"
+url: "https://aegisrag.dev"
+abstract: >-
+  A secure, tenant-isolated Retrieval-Augmented Generation platform designed
+  for regulated industries. Teams upload documents, index them into a vector
+  database, and ask natural-language questions answered from those documents
+  with source citations. Tenant isolation and classification-based access
+  control are enforced at every layer, from the API through to the vector
+  store, rather than at the application boundary alone. Document ingestion
+  runs asynchronously, inference is pluggable across local and GPU-backed
+  providers, and every operation produces an audit record. Built with
+  FastAPI, PostgreSQL, Qdrant, Celery and Next.js.
+keywords:
+  - "retrieval-augmented generation"
+  - "RAG"
+  - "multi-tenancy"
+  - "tenant isolation"
+  - "access control"
+  - "vector database"
+  - "regulated industries"
+  - "audit logging"
+  - "large language models"
+license: "Apache-2.0"
+version: "0.4.0"
+date-released: 2026-12-11
